@@ -32,4 +32,4 @@ Balancing core clocks, memory frequencies, and power limits during dual-mining c
 Ready to optimize your mining rig? Get the latest version and updates from the official releases page:
 
 👉 **[Download from Releases](../../releases)**
-                                                   
+                                                    
